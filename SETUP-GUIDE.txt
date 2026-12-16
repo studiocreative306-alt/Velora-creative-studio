@@ -1,0 +1,50 @@
+VELORA CREATIVE STUDIO — V8 SETUP GUIDE
+========================================
+
+A. PUBLISH ON GITHUB PAGES
+1. Open your repository: studiocreative306-alt/Velora-creative-studio.
+2. Tap Add file > Upload files.
+3. Upload all files and folders from the extracted V8 package:
+   index.html, ads.html, edit.html, production.html, admin.html,
+   assets/, README.txt, SETUP-GUIDE.txt and supabase-setup.sql.
+4. Ensure index.html is at the repository root, not inside another folder.
+5. Commit the upload to the main branch.
+6. Open repository Settings > Pages.
+7. Choose Deploy from a branch, branch main, folder /(root), then Save.
+8. Wait for GitHub Pages to finish and use the published URL shown there.
+
+B. VERIFY WHATSAPP
+Open assets/config.js and check whatsappNumber. It must contain country
+code and digits only, without +, spaces or hyphens.
+
+C. OPTIONAL: ACTIVATE PORTFOLIO AND ADMIN
+The website's admin dashboard and portfolio galleries use Supabase.
+1. Create a Supabase project.
+2. Copy the Project URL and publishable/anon key into assets/config.js.
+3. Run supabase-setup.sql in Supabase SQL Editor.
+4. Create a public Storage bucket named portfolio.
+5. Create the admin account and apply the admin app_metadata role as
+   described in the SQL/setup notes.
+6. Test sign-in and upload using /admin.html.
+
+Never place a Supabase service_role or secret key in assets/config.js.
+Do not assume uploads are active until Supabase setup is complete.
+
+D. V8 PRICING
+Promotional videos: 1 = ₹500; 5 = ₹1,999; 10 = ₹3,499.
+UGC-style ads: 1 = ₹250; 5 = ₹1,000; 10 = ₹1,800.
+Short-form editing: from ₹499.
+Single editable template: from ₹299.
+Videography: from ₹449.
+Photography: from ₹300.
+
+Prices are introductory estimates. Confirm scope, usage, revisions, location,
+deliverables and availability with the customer before accepting an order.
+
+E. QUICK TEST
+[ ] Homepage loads at the GitHub Pages URL.
+[ ] Ads & Videos, Editing & Templates, and Photo & Film pages open.
+[ ] Mobile navigation works.
+[ ] WhatsApp links open the correct chat.
+[ ] Pricing matches the V8 list above.
+[ ] Admin and portfolio functions are tested only after Supabase setup.
